@@ -4,14 +4,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>GameVault — твоя бібліотека ігор</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header>
-        <h2>GameVault</h2>
+    <header class="site-header">
+        <p>GameVault</p>
 
-        <nav>
+        <nav class="site-nav">
             <ul>
                 <li><a href="#about">Про сервіс</a></li>
                 <li><a href="#features">Можливості</a></li>
@@ -22,9 +29,9 @@
         </nav>
     </header>
 
-    <main>
+    <main class="container">
 
-        <section id="about">
+        <section id="about" class="hero">
             <h1>GameVault — твоя ігрова бібліотека</h1>
 
             <p>
@@ -34,13 +41,13 @@
             </p>
 
             <img
-                src="https://images.unsplash.com/photo-1542751371-adc38448a05e"
-                alt="Ігровий комп'ютер та обладнання для геймінгу"
-                width="600"
-            >
+    class="hero-image"
+    src="https://images.unsplash.com/photo-1542751371-adc38448a05e"
+    alt="Ігровий комп'ютер та обладнання для геймінгу"
+>
         </section>
 
-        <section id="features">
+        <section id="features" class="content-section">
             <h2>Що всередині GameVault?</h2>
 
             <h3>Основні можливості</h3>
@@ -63,10 +70,10 @@
             </ol>
         </section>
 
-        <section id="pricing">
+        <section id="pricing" class="content-section">
             <h2>Тарифи GameVault</h2>
 
-            <table border="1">
+            <table class="pricing-table">
                 <caption>Порівняння можливостей тарифів</caption>
 
                 <thead>
@@ -121,12 +128,12 @@
             </table>
         </section>
 
-        <section id="subscription">
+        <section id="subscription" class="content-section">
             <h2>Приєднуйся до GameVault</h2>
 
             <p>Заповни форму, щоб створити власну ігрову бібліотеку.</p>
 
-            <form action="#" method="post">
+            <form action="#" method="post" class="subscription-form">
 
                 <p>
                     <label for="name">Твоє ім'я:</label>
@@ -214,7 +221,7 @@
             </form>
         </section>
 
-        <section id="faq">
+        <section id="faq" class="content-section">
             <h2>Часті запитання</h2>
 
             <details>
@@ -243,10 +250,10 @@
 
     </main>
 
-    <footer>
+    <footer class="site-footer">
         <p>
             Контактна пошта:
-            <a href="  nepishisudagame.com">
+            <a href="mailto:nepishisudagame.com">
                 nepishisudagame.com
             </a>
         </p>
