@@ -1,0 +1,264 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameVault — твоя бібліотека ігор</title>
+</head>
+<body>
+
+    <header>
+        <h2>GameVault</h2>
+
+        <nav>
+            <ul>
+                <li><a href="#about">Про сервіс</a></li>
+                <li><a href="#features">Можливості</a></li>
+                <li><a href="#pricing">Тарифи</a></li>
+                <li><a href="#subscription">Підписка</a></li>
+                <li><a href="#faq">FAQ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="about">
+            <h1>GameVault — твоя ігрова бібліотека</h1>
+
+            <p>
+                Зберігай улюблені ігри в одному місці,
+                відстежуй свій прогрес, виставляй оцінки
+                та створюй власну колекцію.
+            </p>
+
+            <img
+                src="https://images.unsplash.com/photo-1542751371-adc38448a05e"
+                alt="Ігровий комп'ютер та обладнання для геймінгу"
+                width="600"
+            >
+        </section>
+
+        <section id="features">
+            <h2>Що всередині GameVault?</h2>
+
+            <h3>Основні можливості</h3>
+
+            <ul>
+                <li>Створення власної бібліотеки відеоігор.</li>
+                <li>Відстеження пройдених ігор та ігор у процесі.</li>
+                <li>Список бажаних ігор для майбутнього проходження.</li>
+                <li>Особисті оцінки та відгуки про ігри.</li>
+                <li>Категоризація ігор за жанрами та платформами.</li>
+                <li>Статистика ігрового прогресу.</li>
+            </ul>
+
+           <h3>Як почати користуватися?</h3>
+
+            <ol>
+                <li>Зареєструйся на платформі.</li>
+                <li>Обери відповідний тариф.</li>
+                <li>Додай перші ігри до своєї бібліотеки.</li>
+            </ol>
+        </section>
+
+        <section id="pricing">
+            <h2>Тарифи GameVault</h2>
+
+            <table border="1">
+                <caption>Порівняння можливостей тарифів</caption>
+
+                <thead>
+                    <tr>
+                        <th scope="col" rowspan="2">Можливості</th>
+                        <th scope="col" colspan="3">Тарифи</th>
+                    </tr>
+
+                    <tr>
+                        <th scope="col">Free</th>
+                        <th scope="col">Gamer</th>
+                        <th scope="col">Ultimate</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <th scope="row">Кількість ігор</th>
+                        <td>20</td>
+                        <td>100</td>
+                        <td>Без обмежень</td>
+                    </tr>
+
+                    <tr>
+                        <th scope="row">Оцінки та відгуки</th>
+                        <td>Так</td>
+                        <td>Так</td>
+                        <td>Так</td>
+                    </tr>
+
+                    <tr>
+                        <th scope="row">Статистика</th>
+                        <td>Базова</td>
+                        <td>Розширена</td>
+                        <td>Повна</td>
+                    </tr>
+
+                    <tr>
+                        <th scope="row">Особисті категорії</th>
+                        <td>3</td>
+                        <td>10</td>
+                        <td>Без обмежень</td>
+                    </tr>
+
+                    <tr>
+                        <th scope="row">Ціна за місяць</th>
+                        <td>0 грн</td>
+                        <td>99 грн</td>
+                        <td>199 грн</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="subscription">
+            <h2>Приєднуйся до GameVault</h2>
+
+            <p>Заповни форму, щоб створити власну ігрову бібліотеку.</p>
+
+            <form action="#" method="post">
+
+                <p>
+                    <label for="name">Твоє ім'я:</label>
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        required
+                    >
+                </p>
+
+                <p>
+                    <label for="email">Електронна пошта:</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        required
+                    >
+                </p>
+
+                <p>
+                    <label for="phone">Номер телефону:</label>
+                    <input
+                        type="tel"
+                        id="phone"
+                        name="phone"
+                    >
+                </p>
+
+                <p>
+                    <label for="plan">Обери тариф:</label>
+                    <select id="plan" name="plan">
+                        <option value="free">Free</option>
+                        <option value="gamer">Gamer</option>
+                        <option value="ultimate">Ultimate</option>
+                    </select>
+                </p>
+
+                <fieldset>
+                    <legend>Формат сповіщень:</legend>
+
+                    <input
+                        type="radio"
+                        id="email-notifications"
+                        name="notifications"
+                        value="email"
+                        checked
+                    >
+                    <label for="email-notifications">Email</label>
+
+                    <input
+                        type="radio"
+                        id="telegram-notifications"
+                        name="notifications"
+                        value="telegram"
+                    >
+                    <label for="telegram-notifications">Telegram</label>
+                </fieldset>
+
+                <p>
+                    <input
+                        type="checkbox"
+                        id="agreement"
+                        name="agreement"
+                        required
+                    >
+                    <label for="agreement">
+                        Я погоджуюся з умовами використання сервісу.
+                    </label>
+                </p>
+
+                <p>
+                    <label for="message">Побажання та пропозиції:</label>
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="5"
+                        cols="40"
+                    ></textarea>
+                </p>
+
+                <button type="submit">Зареєструватися</button>
+
+            </form>
+        </section>
+
+        <section id="faq">
+            <h2>Часті запитання</h2>
+
+            <details>
+                <summary>Що таке GameVault?</summary>
+                <p>
+                    Це сервіс для створення та керування
+                    власною бібліотекою відеоігор.
+                </p>
+            </details>
+
+            <details>
+                <summary>Чи можна користуватися безкоштовно?</summary>
+                <p>
+                    Так, для цього існує тариф Free.
+                </p>
+            </details>
+
+            <details>
+                <summary>Чи можна змінити тариф?</summary>
+                <p>
+                    Так, користувач може обрати інший тариф
+                    відповідно до своїх потреб.
+                </p>
+            </details>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>
+            Контактна пошта:
+            <a href="  nepishisudagame.com">
+                nepishisudagame.com
+            </a>
+        </p>
+
+        <p>Ми в соціальних мережах:</p>
+
+        <ul>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">Telegram</a></li>
+            <li><a href="#">Discord</a></li>
+        </ul>
+    </footer>
+
+</body>
+</html>
