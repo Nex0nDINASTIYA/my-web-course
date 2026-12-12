@@ -96,3 +96,260 @@ button, summary, a { -webkit-tap-highlight-color: transparent; }
     font-size: 15px;
     line-height: 1.55;
 }
+.hero-description { max-width: 580px; margin-inline: auto; text-wrap: balance; }
+
+.catalog-section { padding-bottom: clamp(48px, 7vw, 92px); }
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 12px;
+    margin-bottom: 22px;
+}
+.section-heading h2, .about-section h2 {
+    margin-top: 5px;
+    font-size: clamp(23px, 3vw, 30px);
+    letter-spacing: -.045em;
+    line-height: 1.15;
+}
+.products-count {
+    color: var(--muted);
+    font-size: 13px;
+    white-space: nowrap;
+}
+.products-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 32px var(--card-gap);
+}
+
+/* Картки Style 4: квадратне фото та відступи лише під ним. */
+.product-card {
+    position: relative;
+    isolation: isolate;
+    flex: 0 1 var(--card-width);
+    max-width: 100%;
+    container-type: inline-size;
+    min-width: 0;
+    background: #fff;
+    transition: transform 180ms ease;
+}
+.product-image-wrapper {
+    position: relative;
+    aspect-ratio: 1;
+    background: #0c0b10;
+}
+.product-image {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.product-badge {
+    position: absolute;
+    z-index: 1;
+    top: 8px;
+    left: 8px;
+    padding: 3px 5px;
+    background: #0b0a0c;
+    color: #fff;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 1.2;
+}
+.favorite-button {
+    position: absolute;
+    z-index: 2;
+    top: 8px;
+    right: 8px;
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    border: 0;
+    border-radius: 50%;
+    background: #fff;
+    color: var(--ink);
+    font-family: Arial, sans-serif;
+    font-size: 26px;
+    transition: color 160ms ease, background 160ms ease;
+}
+.favorite-button[aria-pressed="true"] { color: var(--accent-hover); }
+@media (hover: hover) {
+    .product-card:hover { transform: translateY(-4px); }
+    .favorite-button:hover { background: #f2ecff; color: var(--accent-hover); }
+}
+
+.product-info { position: relative; padding: 8px 10px; }
+.product-name {
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: -.035em;
+    line-height: 1.2;
+}
+.product-description {
+    margin-top: 2px;
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.3;
+}
+.product-details summary {
+    width: fit-content;
+    max-width: 100%;
+    list-style: none;
+    cursor: pointer;
+}
+.product-details summary::-webkit-details-marker { display: none; }
+.product-details summary::after {
+    display: inline-block;
+    width: 5px;
+    height: 5px;
+    margin: 0 2px 3px 7px;
+    border: solid currentColor;
+    border-width: 0 1px 1px 0;
+    transform: rotate(45deg);
+    content: "";
+}
+.product-details[open] summary::after { transform: rotate(225deg); margin-bottom: 0; }
+.product-details summary:hover { color: var(--accent-hover); }
+.product-details > p, .product-colors {
+    margin-top: 8px;
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.45;
+}
+/* У першому варіанті кольори закріплено під фото, а рейтинг — під назвою. */
+.product-card-light .product-info { padding-top: 37px; }
+.product-colors {
+    position: absolute;
+    top: 9px;
+    left: 10px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin: 0;
+}
+.product-brand { margin-bottom: 4px; font-size: 13px; font-weight: 500; }
+.rating-row { position: relative; min-height: 23px; margin-top: 4px; }
+.product-rating {
+    position: absolute;
+    top: 0;
+    left: 0;
+    font-size: 12px;
+    line-height: 1.5;
+}
+.color-dot { width: 11px; height: 11px; border: 1px solid #0003; border-radius: 50%; }
+.color-purple { background: #7049df; }
+.color-pink { background: #e5a0ba; }
+.color-black { background: #171619; }
+.color-white { background: #fff; }
+.rating-stars { color: var(--ink); letter-spacing: 1px; }
+
+.product-bottom {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: start;
+    gap: 0 5px;
+    min-height: 63px;
+    margin-top: 6px;
+}
+.product-price {
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1.25;
+    letter-spacing: -.025em;
+}
+.old-price {
+    display: block;
+    color: var(--muted);
+    font-size: 13px;
+    font-weight: 400;
+}
+.quantity-controls {
+    display: flex;
+    align-items: center;
+    align-self: end;
+    gap: 3px;
+    margin-left: auto;
+}
+.add-to-cart, .remove-one {
+    display: grid;
+    place-items: center;
+    width: 48px;
+    height: 48px;
+    border: 0;
+    border-radius: 50%;
+    background: var(--accent);
+    color: #fff;
+    font: 300 30px/1 Arial, sans-serif;
+}
+.add-to-cart:hover { background: var(--accent-hover); }
+.remove-one { width: 44px; height: 44px; background: #f3effb; color: var(--accent-hover); }
+.remove-one:hover { background: #e7def9; }
+.quantity { min-width: 2ch; text-align: center; font-size: 14px; font-variant-numeric: tabular-nums; }
+
+.about-section { padding-block: 36px; border-top: 1px solid var(--line); }
+.about-section h2 { font-size: 23px; margin: 0 0 8px; }
+.about-section p { max-width: 540px; }
+.site-footer { padding-block: 24px; border-top: 1px solid var(--line); }
+.site-footer .container { flex-wrap: wrap; color: var(--muted); font-size: 13px; }
+.site-footer .logo { color: var(--ink); }
+.site-footer a[href^="mailto"] { text-decoration: underline; text-underline-offset: 3px; }
+.back-to-top {
+    position: fixed;
+    z-index: 4;
+    right: max(12px, env(safe-area-inset-right));
+    bottom: max(12px, env(safe-area-inset-bottom));
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: #f3effb;
+    color: var(--accent-hover);
+    font-size: 20px;
+}
+
+/* На вузькому екрані картка має ширину 200 px, як мобільний варіант у макеті. */
+@media (max-width: 869px) {
+    :root { --content-width: 798px; --card-gap: 24px; }
+}
+@media (max-width: 837px) {
+    :root { --content-width: 648px; --card-width: 200px; }
+    .header-container, .site-footer .container { width: calc(100% - 36px); }
+}
+@media (max-width: 687px) {
+    :root { --content-width: 424px; }
+    html { scroll-padding-top: 120px; }
+    .header-container { flex-wrap: wrap; justify-content: space-between; padding-top: 12px; gap: 4px 12px; }
+    .site-nav { flex-basis: 100%; order: 1; }
+    .site-nav ul { justify-content: space-between; }
+    .header-button { padding-inline: 14px; }
+    .hero h1 { font-size: clamp(30px, 7vw, 44px); }
+    .site-footer .container { flex-direction: column; align-items: start; gap: 12px; padding-right: 45px; }
+}
+@media (max-width: 600px) {
+    :root { --content-width: 360px; }
+    .products-grid { flex-direction: column; align-items: center; }
+    .product-card { flex-basis: auto; width: min(100%, var(--card-width)); }
+    .hero { padding-block: 36px; }
+    .section-heading { align-items: center; }
+}
+@container (max-width: 210px) {
+    .product-info { padding: 7px 8px; }
+    .product-badge { top: 6px; left: 6px; padding: 2px 4px; font-size: 11px; }
+    .product-name { font-size: 16px; }
+    .product-description { font-size: 12px; }
+    .product-bottom { min-height: 54px; margin-top: 4px; }
+    .product-price { font-size: 16px; font-weight: 500; }
+    .old-price { font-size: 12px; }
+    .add-to-cart { width: 44px; height: 44px; font-size: 26px; }
+}
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .product-card, .favorite-button { transition: none; }
+    .product-card:hover { transform: none; }
+}
