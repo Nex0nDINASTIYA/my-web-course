@@ -44,3 +44,55 @@ button, summary, a { -webkit-tap-highlight-color: transparent; }
     max-width: 1100px;
     width: calc(100% - 64px);
 }
+.header-container { min-height: 72px; }
+.logo { font-size: 19px; font-weight: 800; letter-spacing: -.055em; }
+.logo span { color: var(--accent); }
+
+.site-nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0 clamp(16px, 2.4vw, 36px);
+    padding: 0;
+    list-style: none;
+}
+.site-nav a, .header-button {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    font-size: 14px;
+}
+.site-nav a:hover, .site-footer a:hover { color: var(--accent); }
+.header-button {
+    padding: 0 19px;
+    border-radius: 24px;
+    background: var(--accent);
+    color: #fff;
+    font-weight: 600;
+}
+.header-button:hover { background: var(--accent-hover); }
+
+.hero {
+    padding-block: clamp(42px, 5vw, 72px) clamp(36px, 4vw, 58px);
+    text-align: center;
+}
+.hero-label, .section-label {
+    color: var(--accent-hover);
+    font-size: 11px;
+    font-weight: 700;
+    line-height: 1.4;
+    letter-spacing: .13em;
+}
+.hero h1 {
+    margin: 10px 0;
+    font-size: clamp(32px, 5.3vw, 60px);
+    letter-spacing: -.055em;
+    line-height: 1.08;
+    text-wrap: balance;
+}
+.hero h1 em { color: var(--accent); font-style: normal; }
+.hero-description, .about-section p {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.55;
+}
